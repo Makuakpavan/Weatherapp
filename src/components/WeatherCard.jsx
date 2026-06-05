@@ -11,7 +11,7 @@ export default function WeatherCard({ weather }) {
         <div className="detail-item">
           <span>💧</span>
           <div>
-            <small>Humidity</small>
+            <small>Humidity</small><br />
             <strong>{weather.main.humidity}%</strong>
           </div>
         </div>
@@ -19,7 +19,7 @@ export default function WeatherCard({ weather }) {
         <div className="detail-item">
           <span>🌬️</span>
           <div>
-            <small>Wind</small>
+            <small>Wind</small><br />
             <strong>{weather.wind.speed} m/s</strong>
           </div>
         </div>
@@ -27,7 +27,7 @@ export default function WeatherCard({ weather }) {
         <div className="detail-item">
           <span>☁️</span>
           <div>
-            <small>Condition</small>
+            <small>Condition</small><br />
             <strong>
               {weather.weather[0].description}
             </strong>

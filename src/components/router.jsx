@@ -7,24 +7,7 @@ import Loader from "./Loader";
 
 export const router = createBrowserRouter([
   {
+    path: "/",
     element: <Layout />,
-    children: [
-      {
-        path: "/",
-        element: (
-          <Suspense fallback={<Loader />}>
-            <Layout />
-          </Suspense>
-        ),
-      },
-      {
-        path: "/contact",
-        element: (
-          <Suspense fallback={<Loader />}>
-            <layout />
-          </Suspense>
-        ),
-      },
-    ],
   },
 ]);
